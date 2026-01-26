@@ -1,0 +1,86 @@
+{
+    // GERAIS
+    "editor.wordWrap": "on",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.tabCompletion": "on",
+    "editor.fontFamily": "IBM Plex Mono, Monaco, Courier New, monospace",
+    "editor.fontSize": 12,
+    "editor.lineHeight": 30,
+    "editor.minimap.enabled": false,
+    "editor.minimap.renderCharacters": false,
+    "editor.colorDecorators": false,
+    "editor.renderWhitespace": "selection",
+    "editor.bracketPairColorization.enabled": false,
+    "files.autoSave": "afterDelay",
+    "editor.formatOnSave": true,
+  
+    // APARÊNCIA
+    "workbench.activityBar.visible": true,
+    "workbench.statusBar.visible": true,
+    "workbench.colorTheme": "Origamid Next",
+    "workbench.iconTheme": "origamid-next-icons",
+  
+    // EXPLORER & JANELAS
+    "explorer.confirmDragAndDrop": false,
+    "explorer.sortOrder": "default",
+    "breadcrumbs.enabled": false,
+    "window.title": "${activeEditorMedium}${separator}${rootName}",
+    "window.newWindowDimensions": "inherit",
+    "diffEditor.renderSideBySide": true,
+  
+    // TERMINAL
+    "terminal.integrated.fontSize": 12,
+  
+    // HTML
+    "html.autoClosingTags": false,
+    "html.format.wrapAttributes": "auto",
+    "html.format.wrapLineLength": 0,
+  
+    // LIVE SERVER
+    "liveServer.settings.donotShowInfoMsg": true,
+    "liveServer.settings.donotVerifyTags": true,
+  
+    // TELEMETRIA & ORTOGRAFIA
+    "telemetry.telemetryLevel": "off",
+    "cSpell.enabled": false,
+  
+    // PRETTIER
+    "prettier.singleQuote": true,
+    "prettier.trailingComma": "all",
+  
+    // ESLINT
+    "eslint.enable": true,
+    "eslint.format.enable": true,
+  
+    // ASSOCIAÇÃO PARA REACT
+    "files.associations": {
+      "*.js": "javascriptreact"
+    },
+  
+    // FORMATADORES POR LINGUAGEM
+    "[javascript]": {
+      "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+      "editor.tabSize": 2
+    },
+    "[javascriptreact]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.tabSize": 2
+    },
+    "[html]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.tabSize": 2
+    },
+    "[css]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.tabSize": 2
+    },
+    "[json]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.tabSize": 2
+    },
+  
+    // IGNORAR @RULE DO TAILWIND
+    "css.lint.unknownAtRules": "ignore"
+  }
+  
