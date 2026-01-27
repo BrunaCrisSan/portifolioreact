@@ -5,6 +5,7 @@ import SecondComponent from './components/SecondComponent';
 import Images from './components/Images';
 import Hooks from './components/Hooks';
 import List from './components/List';
+import RenderCond from './components/RenderCond';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <Images />
       <Hooks />
       <List />
+      <RenderCond x={10} />
     </div>
   );
 }
